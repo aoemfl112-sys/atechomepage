@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" role="img" aria-label="ATEC ??? ????">
+  <g fill="#c41e6b">
+    <!-- Stylized A -->
+    <path d="M12 48 L26 12 L40 48 H34 L31.2 38 H20.8 L18 48 H12 Z M22.4 32 H29.6 L26 22 Z"/>
+    <!-- T E C -->
+    <text x="46" y="48" font-family="Arial Black, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="38" letter-spacing="1">TEC</text>
+  </g>
+  <text x="150" y="72" text-anchor="middle" font-family="Malgun Gothic, Noto Sans KR, sans-serif" font-weight="600" font-size="16" fill="#4d4d4d">??? ????</text>
+</svg>
